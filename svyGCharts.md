@@ -115,8 +115,8 @@ Sets the given value of the given row and column and updates the chart
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onDoubleClick | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when a chart item is double clicked on. |
+| onDoubleClick | event:JSEvent, selection:[Array<ChartSelection>](#chartselection-type) | | Called when a chart item is double clicked on. |
 | onError | event:JSEvent, errorCode:String, errorMessage:String | | Called when an error occurs in the google chart library. |
-| onMouseOut | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when the mouse leaves a chart item. |
-| onMouseOver | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when the mouse enters a chart item. |
+| onMouseOut | event:JSEvent, selection:[Array<ChartSelection>](#chartselection-type) | | Called when the mouse leaves a chart item. |
+| onMouseOver | event:JSEvent, selection:Array<[ChartSelection](#chartselection-type)> | | Called when the mouse enters a chart item. |
 | onSelect | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when a chart item is selected. |
