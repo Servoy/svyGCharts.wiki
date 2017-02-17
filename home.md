@@ -1,3 +1,5 @@
+# svyGCharts Google charts component for NG client
+
 The Google charts (svyGCharts) component is a simple wrapper for the google charts API (see [https://developers.google.com/chart/](https://developers.google.com/chart/)).
 
 Here is a little example. This code
