@@ -11,7 +11,6 @@ The component has the following properties:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-
 | enabled | Boolean | true | The enable state of the component, default true.  |
 | readOnly | dataprovider | false | The readonly state of the component, default false. |
 | styleClass | String | null | Additional style class(es) of the component |
@@ -28,6 +27,8 @@ The component has the following properties:
 
 ## drawChart
 
+Draws a chart of the given type using the given data and options. 
+
 **Params**
 
 | Type   | Name  | Description           | Required |
@@ -38,21 +39,21 @@ The component has the following properties:
 
 **Returns** void
 
-Draws a chart of the given type using the given data and options. 
-
 For chart types, the proper way to provide data and possible options see the documentation for the chart type you want at [https://developers.google.com/chart/interactive/docs/quick_start](https://developers.google.com/chart/interactive/docs/quick_start).
 
 As options you can provide exactly the options that a specific chart supports. There is one special property on the options that you can set called "**firstRowIsData**". That controls whether the first row of the data defines a header row or not. If true, all rows are assumed to be data. If false, the first row is assumed to be a header row, and the values are assigned as column labels. Default is false.
 
 ## getSelection
 
+Gets the current selection of the chart as a ChartSelection array
+
 **Params** none
 
 **Returns** ChartSelection[]
 
-Gets the current selection of the chart as a ChartSelection array
-
 ## setSelection
+
+Sets the selection of the chart of the given row and column
 
 **Params**
 
@@ -63,9 +64,9 @@ Gets the current selection of the chart as a ChartSelection array
 
 **Returns** void
 
-Sets the selection of the chart of the given row and column
-
 ## setValue
+
+Sets the given value of the given row and column and updates the chart
 
 **Params**
 
@@ -77,14 +78,12 @@ Sets the selection of the chart of the given row and column
 
 **Returns** void
 
-Sets the given value of the given row and column and updates the chart
-
 # svyGCharts events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onAction| event:JSEvent | | Method that is executed when the enter key is hit. |
-| onDataChange | oldValue:String, newValue:String, event:JSEvent | Boolean | Method that is executed when the data in the component is successfully changed. |
-| onFocusGained | event:JSEvent| | The method that is executed when the component gains focus. |
-| onFocusLost | event:JSEvent | | The method that is executed when the component looses focus. |
-| onRightClick | event:JSEvent | | The method that is executed when a right click occurs in the text field. |
+| onDoubleClick | event:JSEvent, selection:ChartSelection | | Called when a chart item is double clicked on. |
+| onError | event:JSEvent, errorCode:String, errorMessage:String | | Called when an error occurs in the google chart library. |
+| onMouseOut | event:JSEvent, selection:ChartSelection | | Called when the mouse leaves a chart item. |
+| onMouseOver | event:JSEvent, selection:ChartSelection | | Called when the mouse enters a chart item. |
+| onSelect | event:JSEvent, selection:ChartSelection | | Called when a chart item is selected. |
