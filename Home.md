@@ -20,7 +20,7 @@ The component has the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [drawChart](#drawchart) | type:String, data:Array<Array>>, options:Object | | Draws a chart of the given type using the given data and options |
+| [drawChart](#drawchart) | type:String, data:Array<Array>, options:Object | | Draws a chart of the given type using the given data and options |
 | [getSelection](#getselection) | | ChartSelection[] | Gets the current selection of the chart as a ChartSelection array |
 | [setSelection](#setselection) | row:Number, column:Number |  | Sets the selection of the chart of the given row and column |
 | [setValue](#setvalue) | row:Number, column:Number, value:Object |  | Sets the given value of the given row and column and updates the chart |
@@ -34,7 +34,7 @@ Draws a chart of the given type using the given data and options.
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | String | type | The chart type e.g. 'BarChart', 'ScatterChart', 'ColumnChart', 'PieChart' | Required |
-| Array<Array> | data | The data to show | Required |
+| Array | data | The data to show | Required |
 | Object | options | The chart options | Required |
 
 **Returns** void
