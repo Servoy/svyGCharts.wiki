@@ -22,7 +22,7 @@ elements.svygooglecharts.drawChart('BarChart', data, options);</pre>
 
 will create this chart
 
-![svyGCharts](images/screenshot.png)
+![svyGCharts](wiki/images/screenshot.png)
 
 Table of contents
 * [svyGCharts properties](#svygcharts-properties)
