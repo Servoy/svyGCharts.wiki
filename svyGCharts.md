@@ -54,7 +54,7 @@ ChartSelection is a component specific javascript type returned as an Array of s
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [drawChart](#drawchart) | type:String, data:Array, options:Object | | Draws a chart of the given type using the given data and options |
-| [getSelection](#getselection) | | [ChartSelection[]](chartselection-type) | Gets the current selection of the chart as a ChartSelection array |
+| [getSelection](#getselection) | | [ChartSelection[]](#chartselection-type) | Gets the current selection of the chart as a ChartSelection array |
 | [setSelection](#setselection) | row:Number, column:Number |  | Sets the selection of the chart of the given row and column |
 | [setValue](#setvalue) | row:Number, column:Number, value:Object |  | Sets the given value of the given row and column and updates the chart |
 
@@ -78,7 +78,7 @@ As options you can provide exactly the options that a specific chart supports. T
 
 ## getSelection
 
-Gets the current selection of the chart as a [ChartSelection](chartselection-type) array
+Gets the current selection of the chart as a [ChartSelection](#chartselection-type) array
 
 **Params** none
 
@@ -115,8 +115,8 @@ Sets the given value of the given row and column and updates the chart
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onDoubleClick | event:JSEvent, selection:[ChartSelection](chartselection-type) | | Called when a chart item is double clicked on. |
+| onDoubleClick | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when a chart item is double clicked on. |
 | onError | event:JSEvent, errorCode:String, errorMessage:String | | Called when an error occurs in the google chart library. |
-| onMouseOut | event:JSEvent, selection:[ChartSelection](chartselection-type) | | Called when the mouse leaves a chart item. |
-| onMouseOver | event:JSEvent, selection:[ChartSelection](chartselection-type) | | Called when the mouse enters a chart item. |
-| onSelect | event:JSEvent, selection:[ChartSelection](chartselection-type) | | Called when a chart item is selected. |
+| onMouseOut | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when the mouse leaves a chart item. |
+| onMouseOver | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when the mouse enters a chart item. |
+| onSelect | event:JSEvent, selection:[ChartSelection](#chartselection-type) | | Called when a chart item is selected. |
