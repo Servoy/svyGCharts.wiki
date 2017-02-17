@@ -1,6 +1,6 @@
 The Google charts (svyGCharts) component is a simple wrapper for the google charts API (see [https://developers.google.com/chart/](https://developers.google.com/chart/)).
 
-Here is a little example:
+Here is a little example. This code
 
 <pre>var data = [
      ['Genre', 'Fantasy & Sci Fi', 'Romance', 'Mystery/Crime', 'General', 'Western', 'Literature', 
@@ -17,6 +17,10 @@ var options = {
      isStacked: true
 };
 elements.svygooglecharts.drawChart('BarChart', data, options);</pre>
+
+will create this chart
+
+![svyGCharts](images/screenshot.png)
 
 Table of contents
 * [svyGCharts properties](#svygcharts-properties)
