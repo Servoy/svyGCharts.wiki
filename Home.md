@@ -2,6 +2,7 @@ The Google charts (svyGCharts) component is a simple wrapper for the google char
 
 Table of contents
 * [svyGCharts properties](#svygcharts-properties)
+ * [ChartSelection type](#chartselection-type)
 * [svyGCharts API](#svygcharts-api)
 * [svyGCharts events](#svygcharts-events)
 
@@ -16,11 +17,21 @@ The component has the following properties:
 | styleClass | String | null | Additional style class(es) of the component |
 | visible | Boolean | true | The visible property of the component, default true. |
 
+## ChartSelection type
+
+ChartSelection is a component specific javascript type returned as an Array of such by getSelection or most of the events with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| row | Number |  | The row number of the selection |
+| column | Number |  | The column number of the selection |
+| value | Object |  | The value |
+
 # svyGCharts API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [drawChart](#drawchart) | type:String, data:Array<Array>, options:Object | | Draws a chart of the given type using the given data and options |
+| [drawChart](#drawchart) | type:String, data:Array, options:Object | | Draws a chart of the given type using the given data and options |
 | [getSelection](#getselection) | | ChartSelection[] | Gets the current selection of the chart as a ChartSelection array |
 | [setSelection](#setselection) | row:Number, column:Number |  | Sets the selection of the chart of the given row and column |
 | [setValue](#setvalue) | row:Number, column:Number, value:Object |  | Sets the given value of the given row and column and updates the chart |
